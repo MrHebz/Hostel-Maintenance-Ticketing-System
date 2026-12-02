@@ -2,7 +2,7 @@
 function getMonthName(month) {
     const months = [
         "January", "February", "March", "April", "May", "June",
-        "July", "August", "September", "October", "November", "December "
+        "July", "August", "September", "October", "November", "December"
     ];
 
     if (month >= 1 && month <= 12) {
